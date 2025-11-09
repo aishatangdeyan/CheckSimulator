@@ -1,1 +1,3 @@
 # AutoReStartLeiDian
+
+为了防止使用Alas时出现模拟器卡死或者ALas因某些情况出现罢工的情况,可以自动检测Alas状态和模拟器状态,自动重启模拟器和开启Alas
